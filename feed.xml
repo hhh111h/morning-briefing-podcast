@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>每日双语晨报</title>
+    <link>https://github.com/hhh111h/morning-briefing-podcast</link>
+    <atom:link href="https://hhh111h.github.io/morning-briefing-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <description>每天早晨更新：约 30 分钟高信息密度中文单人女声科技与金融投资播报（AI、半导体、机器人及 A 股主板 60/00 产业链研判）+ 约 10 分钟新闻与日常生活英语口语跟读特训。</description>
+    <itunes:subtitle>AI · 半导体 · 机器人 · A股主板投研与每日英语口语</itunes:subtitle>
+    <itunes:author>每日双语晨报</itunes:author>
+    <itunes:summary>每天早晨更新：约 30 分钟高信息密度中文单人女声科技与金融投资播报（AI、半导体、机器人及 A 股主板 60/00 产业链研判）+ 约 10 分钟新闻与日常生活英语口语跟读特训。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://hhh111h.github.io/morning-briefing-podcast/cover.png" />
+    <itunes:category text="Technology" />
+    <itunes:category text="Business" />
+    <image>
+      <url>https://hhh111h.github.io/morning-briefing-podcast/cover.png</url>
+      <title>每日双语晨报</title>
+      <link>https://github.com/hhh111h/morning-briefing-podcast</link>
+    </image>
+    <item>
+      <title>2026年12月19日（周六）每日双语晨报</title>
+      <description>⏱ 45分29秒（中文31:55 + 英语13:09）
+📌 财经科技：DeepMind安全警示、OpenAI Skydive桌面Agent、台积电CoWoS与High-NA EUV、人形机器人半年4万台；下周一A股主板(60/00)关注圣晖集成/康强电子/太极股份/北方华创/华新精科
+🗣 英语8词+对话：chokepoint, sector rotation, forward guidance, interpretability, on the fence, break the bank, rain or shine, in the same boat｜周六采购早午餐闲聊</description>
+      <itunes:summary>⏱ 45分29秒（中文31:55 + 英语13:09）
+📌 财经科技：DeepMind安全警示、OpenAI Skydive桌面Agent、台积电CoWoS与High-NA EUV、人形机器人半年4万台；下周一A股主板(60/00)关注圣晖集成/康强电子/太极股份/北方华创/华新精科
+🗣 英语8词+对话：chokepoint, sector rotation, forward guidance, interpretability, on the fence, break the bank, rain or shine, in the same boat｜周六采购早午餐闲聊</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">hhh111h/morning-briefing-podcast/pages/ep-2026-12-19</guid>
+      <enclosure url="https://hhh111h.github.io/morning-briefing-podcast/episodes/2026-12-19_morning_briefing.mp3" length="32753984" type="audio/mpeg" />
+      <itunes:duration>00:45:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026年12月17日（周四）每日双语晨报</title>
+      <description>⏱ 46分20秒（中文32:19 + 英语13:36）
+📌 财经科技：GPT-6.3与谷歌免费Agent、华为昇腾破百万、台积电CoWoS与存储涨价、美股芯片反弹；A股主板(60/00)关注工业富联/沪电股份/北方华创/长电科技/双环传动
+🗣 英语8词+对话：margin compression, stage a rebound, scale up, regulatory scrutiny, touch base, cut corners, give it a shot, make ends meet｜午休咖啡账单闲聊</description>
+      <itunes:summary>⏱ 46分20秒（中文32:19 + 英语13:36）
+📌 财经科技：GPT-6.3与谷歌免费Agent、华为昇腾破百万、台积电CoWoS与存储涨价、美股芯片反弹；A股主板(60/00)关注工业富联/沪电股份/北方华创/长电科技/双环传动
+🗣 英语8词+对话：margin compression, stage a rebound, scale up, regulatory scrutiny, touch base, cut corners, give it a shot, make ends meet｜午休咖啡账单闲聊</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">hhh111h/morning-briefing-podcast/pages/ep-2026-12-17</guid>
+      <enclosure url="https://hhh111h.github.io/morning-briefing-podcast/episodes/2026-12-17_morning_briefing.mp3" length="33366817" type="audio/mpeg" />
+      <itunes:duration>00:46:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-16 每日双语晨报 | 甲骨文云暴增与英伟达破位，华为昇腾破百万下的周三A股主板策略</title>
+      <description>45:27（中文32:15 + 英语12:55 + 收尾0:17）｜31.21 MB
+AI(OpenAI安全红线/Anthropic万级智能体) / 半导体(封装分流/昇腾破百万) / 机器人(Duet人机共驾) / 美股(ORCL暴涨/NVDA破位) / A股主板(60/00)哑铃策略
+英语：backlog, oversupply, sticky inflation, human-in-the-loop, lose track of time, get the hang of, split the bill, recharge my batteries</description>
+      <itunes:summary>45:27（中文32:15 + 英语12:55 + 收尾0:17）｜31.21 MB
+AI(OpenAI安全红线/Anthropic万级智能体) / 半导体(封装分流/昇腾破百万) / 机器人(Duet人机共驾) / 美股(ORCL暴涨/NVDA破位) / A股主板(60/00)哑铃策略
+英语：backlog, oversupply, sticky inflation, human-in-the-loop, lose track of time, get the hang of, split the bill, recharge my batteries</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">hhh111h/morning-briefing-podcast/pages/ep-2026-12-16</guid>
+      <enclosure url="https://hhh111h.github.io/morning-briefing-podcast/episodes/2026-12-16_morning_briefing.mp3" length="32728039" type="audio/mpeg" />
+      <itunes:duration>00:45:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-15 每日双语晨报 | DeepSeek-V4.1与G20安全博弈，缩量高切低下周二A股主板策略</title>
+      <description>42:32｜AI(DeepSeek-V4.1/G20安全)/半导体/机器人/A股主板(60/00)缩量高切低策略｜英语：near-miss, push back against, selective, evaporate, sleep through, running behind, wrap things up, treat yourself</description>
+      <itunes:summary>42:32｜AI(DeepSeek-V4.1/G20安全)/半导体/机器人/A股主板(60/00)缩量高切低策略｜英语：near-miss, push back against, selective, evaporate, sleep through, running behind, wrap things up, treat yourself</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0800</pubDate>
+      <guid isPermaLink="false">hhh111h/morning-briefing-podcast/pages/ep-2026-12-15</guid>
+      <enclosure url="https://hhh111h.github.io/morning-briefing-podcast/episodes/2026-12-15_morning_briefing.mp3" length="30625899" type="audio/mpeg" />
+      <itunes:duration>00:42:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
